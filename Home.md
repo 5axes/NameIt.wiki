@@ -16,7 +16,7 @@ Function to add a number in front of each part to identify every part. This func
 
 Note ! If you use to select the elements, the selecting order will also give the number used to identify each models.
 
-![Add Mark](https://github.com/5axes/NameIt/tree/main/images/AddMark.jpg)
+![Add Mark](https://github.com/5axes/NameIt/blob/main/images/AddMark.jpg)
 
 ## Add Number From part
 

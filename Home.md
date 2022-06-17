@@ -2,11 +2,11 @@
 
 This plugin adds an identifier in front of each part present on the builtplate. This identifier can be either a number or the name of the part defined in Cura.
 
-![Menu](https://github.com/5axes/NameIt/main/images/images/menu.png)
+![Menu](https://github.com/5axes/NameIt/blob/master/images/menu.png)
 
 The identifier is linked to the model, if you move the part manually, the identifier will also be moved.
 
-![Move elements](https://github.com/5axes/NameIt/tree/main/images/images/move_part.jpg)
+![Move elements](https://github.com/5axes/NameIt/blob/master/images/move_part.jpg)
 
 This plugin is using the [Trimesh](https://github.com/mikedh/trimesh) library to load STL files and mesh manipulations.
 
@@ -16,7 +16,7 @@ Function to add a number in front of each part to identify every part. This func
 
 Note ! If you use to select the elements, the selecting order will also give the number used to identify each models.
 
-![Add Mark](https://github.com/5axes/NameIt/tree/main/images/images/AddMark.jpg)
+![Add Mark](https://github.com/5axes/NameIt/tree/main/images/AddMark.jpg)
 
 ## Add Number From part
 

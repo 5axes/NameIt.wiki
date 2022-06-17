@@ -2,11 +2,11 @@
 
 This plugin adds an identifier in front of each part present on the builtplate. This identifier can be either a number or the name of the part defined in Cura.
 
-![Menu](https://github.com/5axes/NameIt/blob/master/images/menu.png)
+![Menu](https://github.com/5axes/NameIt/blob/main/images/menu.png)
 
 The identifier is linked to the model, if you move the part manually, the identifier will also be moved.
 
-![Move elements](https://github.com/5axes/NameIt/blob/master/images/move_part.jpg)
+![Move elements](https://github.com/5axes/NameIt/blob/main/images/move_part.jpg)
 
 This plugin is using the [Trimesh](https://github.com/mikedh/trimesh) library to load STL files and mesh manipulations.
 
@@ -22,14 +22,14 @@ Note ! If you use to select the elements, the selecting order will also give the
 
 Function to add a number in front of each part to identify every part. This function can be used by selecting the elements or a global identification without selection. If the name of the part in the Cura Projec contains an integer number between two parentheses. This number will be used to identify the part. Ie Ultimaker_wheel_pulley.stl **(2)** -> **2**.
 
-![Add Number From part](https://github.com/5axes/NameIt/tree/main/images/images/from_part_name.png)
+![Add Number From part](https://github.com/5axes/NameIt/blob/main/images/from_part_name.png)
 
 
 ## Add Name
 
 Function to add the name of the element in front of each part to identify every part. This function can be used by selecting the elements or a global identification without selection. 
 
-![Add Name](https://github.com/5axes/NameIt/tree/main/images/images/AddName.jpg)
+![Add Name](https://github.com/5axes/NameIt/blob/main/images/AddName.jpg)
 
 The name of the part is systematically converted into capital letters. This is a normal and desired feature. Capital letters are often easier to print (for example no dot on the i or j; I J)
 
@@ -45,9 +45,9 @@ Note : the generated meshes are identified by a specific attribute "Identificati
 
 The function **Define Text Size** gives you the possibility to change the text definition size.
 
-![define default size](https://github.com/5axes/NameIt/tree/main/images/images/size.jpg)
+![define default size](https://github.com/5axes/NameIt/blob/main/images/size.jpg)
 
-![text parameters](https://github.com/5axes/NameIt/tree/main/images/images/parameters.png)
+![text parameters](https://github.com/5axes/NameIt/blob/main/images/parameters.png)
 
 
 ## Help

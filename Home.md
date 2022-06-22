@@ -10,6 +10,12 @@ The identifier is linked to the model, if you move the part manually, the identi
 
 This plugin is using the [Trimesh](https://github.com/mikedh/trimesh) library to load STL files and for mesh manipulations.
 
+### recommendations
+
+It is preferable for a better functioning of the plugin not to activate in cura the option "ensure models are kept apart"
+
+![Ensure models are kept apart](https://github.com/5axes/NameIt/blob/main/images/ensure_model_kept_apart.png)
+
 ## Add Number
 
 Function to add a number in front of each part to identify every part. This function can be used by selecting the elements or a global identification without selection. 

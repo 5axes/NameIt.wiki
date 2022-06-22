@@ -10,7 +10,7 @@ The identifier is linked to the model, if you move the part manually, the identi
 
 This plugin is using the [Trimesh](https://github.com/mikedh/trimesh) library to load STL files and for mesh manipulations.
 
-### recommendations
+### Recommendations
 
 It is preferable for a better functioning of the plugin not to activate in cura the option "ensure models are kept apart"
 

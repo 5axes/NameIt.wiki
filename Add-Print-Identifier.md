@@ -32,7 +32,7 @@ if the name of the part contains several number , the last one will be used.
 
 Ie Ultimaker_wheel_(155).stl **(1)** -> **1**.
 
-The biggest number found in the identifier creation, will be keep in memory. So if you decide to use the function [Add Number](Add_Number). Then the new number creation will start form this value.
+The biggest number found in the identifier creation, will be keep in memory. So if you decide to use the function [Add Number](#Add-Number). Then the new number creation will start form this value.
 
 
 ## Add Name

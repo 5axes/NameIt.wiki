@@ -22,9 +22,17 @@ Note ! If you use to select the elements, the selecting order will also give the
 
 ## Add Number From part
 
-Function to add a number in front of each part to identify every part. This function can be used by selecting the elements or a global identification without selection. If the name of the part in the Cura Project contains an integer number between two parentheses; this number will be used to identify the part. Ie Ultimaker_wheel_pulley.stl **(2)** -> **2**.
+Function to add a number in front of each part to identify every part. This function can be used by selecting the elements or a global identification without selection. If the name of the part in the Cura Project contains an integer number between two parentheses; this number will be used to identify the part. 
+
+Ie Ultimaker_wheel_pulley.stl **(2)** -> **2**.
 
 ![Add Number From part](https://github.com/5axes/NameIt/blob/main/images/from_part_name.png)
+
+if the name of the part contains several number , the last one will be used.
+
+Ie Ultimaker_wheel_(155).stl **(1)** -> **1**.
+
+The biggest number found in the identifier creation, will be keep in memory. So if you decide to use the function [Add Number](Add_Number). Then the new number creation will start form this value.
 
 
 ## Add Name

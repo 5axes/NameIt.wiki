@@ -3,9 +3,9 @@ Font designed for optimal FDM Printing.
 Specification: 
 - Must be print easily with a 0.4 nozzle using Cura 5.0
 - Easy printing is: 
-* Printing a single outer contour,
-* No interior infill
-* Continuous motion that minimizes letter wraping when printing the first layer
+> * Printing a single outer contour,
+> * No interior infill
+> * Continuous motion that minimizes letter wraping when printing the first layer
 
 
 ![Font NameIt Rounded Bold](https://github.com/5axes/NameIt/blob/main/images/fontNameIt.png)

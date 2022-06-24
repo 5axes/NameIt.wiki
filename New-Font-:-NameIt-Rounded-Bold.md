@@ -59,7 +59,7 @@ You can edit this project file [NameItRounded-Bold.sfd](https://github.com/5axes
 ![+-±×÷](https://github.com/5axes/NameIt/blob/main/images/+-±×÷.png)
 
 ## ¹²³©®°¼½¾¿þπƒ‰™¡‘’»«
-![¹²³©®°¼½¾¿þπƒ‰™¡‘’»«](https://github.com/5axes/NameIt/blob/main/images/¹²³©®°¼½¾¿þπƒ‰™¡‘’»«.png)
+![¹²³©®°¼½¾¿þπƒ‰™¡‘’](https://github.com/5axes/NameIt/blob/main/images/¹²³©®°¼½¾¿þπƒ‰™¡‘’»«.png)
 
 ## * ‘’/\:?.<>|
 ![* ‘’/\:?.<>|](https://github.com/5axes/NameIt/blob/main/images/code_spe.png)

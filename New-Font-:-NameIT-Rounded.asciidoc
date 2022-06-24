@@ -1,3 +1,5 @@
-Font desgined for optimal FDM Printing
+Font designed for optimal FDM Printing.
 
-fontNameIt.png
+![Font NameIt Rounded Bold](https://github.com/5axes/NameIt/blob/main/images/fontNameIt.png)
+
+The creation of this policy is still in progress.

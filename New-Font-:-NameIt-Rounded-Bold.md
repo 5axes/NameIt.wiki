@@ -35,13 +35,13 @@ You can edit this project file [NameItRounded-Bold.sfd](https://github.com/5axes
 ![ÀÁÂÃÄÅ](https://github.com/5axes/NameIt/blob/main/images/ÀÁÂÃÄÅ.png)
 
 ## ÈÉÊË
-![0123456789](https://github.com/5axes/NameIt/blob/main/images/0123456789.png)
-
-## ÒÓÔÕÖØ
-![ÒÓÔÕÖØ](https://github.com/5axes/NameIt/blob/main/images/ÒÓÔÕÖØ.png)
+![0123456789](https://github.com/5axes/NameIt/blob/main/images/ÈÉÊË.png)
 
 ## ÌÍÎÏ
 ![ÌÍÎÏ](https://github.com/5axes/NameIt/blob/main/images/ÌÍÎÏ.png)
+
+## ÒÓÔÕÖØ
+![ÒÓÔÕÖØ](https://github.com/5axes/NameIt/blob/main/images/ÒÓÔÕÖØ.png)
 
 ## ÙÚÛÜ
 ![ÙÚÛÜ](https://github.com/5axes/NameIt/blob/main/images/ÙÚÛÜ.png)
@@ -57,7 +57,6 @@ You can edit this project file [NameItRounded-Bold.sfd](https://github.com/5axes
 
 ## +-±×÷
 ![+-±×÷](https://github.com/5axes/NameIt/blob/main/images/+-±×÷.png)
-
 
 ## ¹²³©®°¼½¾¿þπƒ‰™¡‘’»«
 ![¹²³©®°¼½¾¿þπƒ‰™¡‘’»«](https://github.com/5axes/NameIt/blob/main/images/¹²³©®°¼½¾¿þπƒ‰™¡‘’»«.png)

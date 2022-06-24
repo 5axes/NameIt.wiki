@@ -52,8 +52,6 @@ You can edit this project file [NameItRounded-Bold.sfd](https://github.com/5axes
 ## ÇÐÑß
 ![ÇÐÑß](https://github.com/5axes/NameIt/blob/main/images/ÇÐÑß.png)
 
-## ,;…
-![,;…](https://github.com/5axes/NameIt/blob/main/images/,;….png)
 
 ## +-±×÷
 ![+-±×÷](https://github.com/5axes/NameIt/blob/main/images/+-±×÷.png)

@@ -22,3 +22,30 @@ You can edit this project file [NameItRounded-Bold.sfd](https://github.com/5axes
 ## 0123456789
 ![0123456789](https://github.com/5axes/NameIt/blob/main/images/0123456789.png)
 
+## %&~@{([-_^)]=}’`
+
+## ¥$£€
+
+## ÆŒ
+
+## ÀÁÂÃÄÅ
+
+## ÈÉÊË
+
+## ÒÓÔÕÖØ
+
+## ÌÍÎÏ
+
+## ÙÚÛÜ
+
+## ÝŸ
+
+## ÇÐÑß
+
+## ,;…
+
+## +-±×÷
+
+## ¹²³©®°¼½¾¿þπƒ‰™¡‘’»«
+
+## * ‘’/\:?.<>|

@@ -23,29 +23,44 @@ You can edit this project file [NameItRounded-Bold.sfd](https://github.com/5axes
 ![0123456789](https://github.com/5axes/NameIt/blob/main/images/0123456789.png)
 
 ## %&~@{([-_^)]=}’`
+![%&~@{([-_^)]=}’`](https://github.com/5axes/NameIt/blob/main/images/%&~@{([-_^)]=}’`.png)
 
 ## ¥$£€
+![¥$£€](https://github.com/5axes/NameIt/blob/main/images/¥$£€.png)
 
 ## ÆŒ
+![ÆŒ](https://github.com/5axes/NameIt/blob/main/images/ÆŒ.png)
 
 ## ÀÁÂÃÄÅ
+![ÀÁÂÃÄÅ](https://github.com/5axes/NameIt/blob/main/images/ÀÁÂÃÄÅ.png)
 
 ## ÈÉÊË
+![0123456789](https://github.com/5axes/NameIt/blob/main/images/0123456789.png)
 
 ## ÒÓÔÕÖØ
+![ÒÓÔÕÖØ](https://github.com/5axes/NameIt/blob/main/images/ÒÓÔÕÖØ.png)
 
 ## ÌÍÎÏ
+![ÌÍÎÏ](https://github.com/5axes/NameIt/blob/main/images/ÌÍÎÏ.png)
 
 ## ÙÚÛÜ
+![ÙÚÛÜ](https://github.com/5axes/NameIt/blob/main/images/ÙÚÛÜ.png)
 
 ## ÝŸ
+![ÝŸ](https://github.com/5axes/NameIt/blob/main/images/ÝŸ.png)
 
 ## ÇÐÑß
+![ÇÐÑß](https://github.com/5axes/NameIt/blob/main/images/ÇÐÑß.png)
 
 ## ,;…
+![,;…](https://github.com/5axes/NameIt/blob/main/images/,;….png)
 
 ## +-±×÷
+![+-±×÷](https://github.com/5axes/NameIt/blob/main/images/+-±×÷.png)
+
 
 ## ¹²³©®°¼½¾¿þπƒ‰™¡‘’»«
+![¹²³©®°¼½¾¿þπƒ‰™¡‘’»«](https://github.com/5axes/NameIt/blob/main/images/¹²³©®°¼½¾¿þπƒ‰™¡‘’»«.png)
 
 ## * ‘’/\:?.<>|
+![* ‘’/\:?.<>|](https://github.com/5axes/NameIt/blob/main/images/code_spe.png)

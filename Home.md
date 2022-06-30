@@ -66,6 +66,18 @@ You can also specify a specific ***Initial Layer Speed*** used to print these ma
 
 ![Initial Layer Speed](https://github.com/5axes/NameIt/blob/main/images/initial_layer_speed.jpg)
 
+## Use Middle Mode
+
+By using this option the text will be add not on the border of the part but mirrored in the center of the print. In this way only the line pattern of the first layer is modified, without adding to much print time.
+
+![Middle Mode](https://github.com/5axes/NameIt/blob/main/images/MiddleMode.jpg)
+ 
+If you want to use this mode, you must fix the ***Mesh Fixes*** Union Overlaping Volumes to ***false**.
+
+It could be also possible according to the Cura release to modify the parameters ***Remove Mesh Intersection***  and ***Alternate Mesh Removal** to True.
+
+
+![Middle Mode Parameters](https://github.com/5axes/NameIt/blob/main/images/MiddleModeParameters.jpg)
 
 ## Help
 

@@ -87,7 +87,7 @@ The menu function **Switch Middle mode** gives you the possibility to set/unset 
 
 In the case of the creation of the text mesh that will be used for the identification of the part in the ***Middle Mode*** differs from the normal mode by a specific creation process: 
 - The mesh is created in the center of the part and is inverted by a mirror function so that the lettering appears in the right orientation under the part.
-- In order to make the text appear clearly the mesh is created by setting individual parameters ***Wall Line Count*** to 0, **Infill Density*** to 0% and ***Top/Bottom thickness*** for upper and lower layers to 0 to create a void around the text location.
+- In order to make the text appear clearly the mesh is created by setting individual parameters ***Wall Line Count*** to 0, ***Infill Density*** to 0% and ***Top/Bottom thickness*** for upper and lower layers to 0 to create a void around the text location.
 
 ![Middle Mode Settings](https://github.com/5axes/NameIt/blob/main/images/SettingsMiddleMode.jpg)
 

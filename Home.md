@@ -72,7 +72,7 @@ By using this option the text will be add not on the border of the part but mirr
 
 ![Middle Mode](https://github.com/5axes/NameIt/blob/main/images/MiddleMode.jpg)
  
-If you want to use this mode, you must fix the ***Mesh Fixes*** Union Overlaping Volumes to ***false***.
+If you want to use this mode, you must fix the ***Mesh Fixes*** -> ***Union Overlaping Volumes*** to ***false***.
 
 It could be also possible according to the Cura release to modify the parameters ***Remove Mesh Intersection***  and ***Alternate Mesh Removal*** to True.
 

@@ -71,7 +71,9 @@ You can also specify a specific ***Initial Layer Speed*** used to print these ma
 By using this option the text will be add not on the border of the part but mirrored in the center of the print. In this way only the line pattern of the first layer is modified, without adding to much print time.
 
 ![Middle Mode](https://github.com/5axes/NameIt/blob/main/images/MiddleMode.jpg)
- 
+
+### Special settings
+
 If you want to use this mode, you must fix the ***Mesh Fixes*** -> ***Union Overlaping Volumes*** to ***false***.
 
 It could be also possible according to the Cura release to modify the parameters ***Remove Mesh Intersection***  and ***Alternate Mesh Removal*** to True.
@@ -79,7 +81,15 @@ It could be also possible according to the Cura release to modify the parameters
 
 ![Middle Mode Parameters](https://github.com/5axes/NameIt/blob/main/images/MiddleModeParameters.jpg)
 
-The Menu function **Switch Middle mode** gives you the possibility to set/unset this mode without the necessity to go in the settings menu. 
+The menu function **Switch Middle mode** gives you the possibility to set/unset this mode without the necessity to go in the settings menu. 
+
+## Specific Mesh creation for the Middlemode
+
+In the case of the creation of the text mesh that will be used for the identification of the part in the ***Middle Mode*** differs from the normal mode by a specific creation process: 
+- The mesh is created in the center of the part and is inverted by a mirror function so that the lettering appears in the right orientation under the part.
+- In order to make the text appear clearly the mesh is created by setting individual parameters ***Wall Line Count*** to 0, **Infill Density*** to 0% and ***Top/Bottom thickness*** for upper and lower layers to 0 to create a void around the text location.
+
+![Middle Mode Settings](https://github.com/5axes/NameIt/blob/main/images/SettingsMiddleMode.jpg)
 
 ## Help
 

@@ -13,6 +13,8 @@ This plugin is using the [Trimesh](https://github.com/mikedh/trimesh) library to
 The font used to create the texts is based on the [Gill Sans MT:style=Bold](https://docs.microsoft.com/en-us/typography/font-list/gill-sans-mt) font style.
 And [Arial Rounded MT](https://docs.microsoft.com/en-us/typography/font-list/arial-rounded-mt)
 
+A special font we called [NameIt Rounded](https://github.com/5axes/NameIt/wiki/New-Font-:-NameIt-Rounded-Bold) was created for this plugin. The objective of this TrueType font is to be more easily printable with a 3D FDM printing process.
+
 ## Add Number
 
 Function to add a number in front of each part to identify every part. This function can be used by selecting the elements or a global identification without selection. 

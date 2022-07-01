@@ -79,6 +79,8 @@ It could be also possible according to the Cura release to modify the parameters
 
 ![Middle Mode Parameters](https://github.com/5axes/NameIt/blob/main/images/MiddleModeParameters.jpg)
 
+The Menu function **Switch Middle mode** gives you the possibility to set/unset this mode without the necessity to go in the settings menu. 
+
 ## Help
 
 This function will redirect you on the [Wiki](https://github.com/5axes/NameIt/wiki) of this repositery.

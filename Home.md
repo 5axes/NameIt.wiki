@@ -58,7 +58,7 @@ Note : the generated meshes are identified by a specific attribute "Identificati
 
 ## Rename models
 
-Fonction to rename several models in the same times.
+Changes the name of the model in the "Object List" in the lower left corner of the viewport. Function to rename several models in the same times.
 
 In case of several modifications  the first Item will start from (0)  -> can be usefull for the function **Add Number From Part** 
 

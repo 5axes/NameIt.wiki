@@ -68,15 +68,26 @@ You can also specify a specific ***Initial Layer Speed*** used to print these ma
 
 ![Initial Layer Speed](https://github.com/5axes/NameIt/blob/main/images/initial_layer_speed.jpg)
 
-## Use Middle Mode
+### Text location option
+
+#### Center & Center (not filled)
 
 By using this option the text will be add not on the border of the part but mirrored in the center of the print. In this way only the line pattern of the first layer is modified, without adding to much print time.
 
-![Middle Mode](https://github.com/5axes/NameIt/blob/main/images/MiddleMode.jpg)
+![Center Mode](https://github.com/5axes/NameIt/blob/main/images/CenterMode.jpg)
+ 
+![Middle Mode Parameters](https://github.com/5axes/NameIt/blob/main/images/CenterModeParameters.jpg)
 
-### Special settings
 
-If you want to use this mode, you must fix the ***Mesh Fixes*** -> ***Union Overlaping Volumes*** to ***false***.
+The Location type **Center (not filled)** generate a model without infil/Wall and Top/bottom layer. The result if these settings is normaly a text engraved in the bottom of the part.
+
+![center not filled](https://github.com/5axes/NameIt/blob/main/images/center_not_filled.jpg)
+
+![center filled](https://github.com/5axes/NameIt/blob/main/images/center_filled.jpg)
+
+#### Special settings
+
+If you want to use these modes, you must fix the ***Mesh Fixes*** -> ***Union Overlaping Volumes*** to ***false***.
 
 It could be also possible according to the Cura release to modify the parameters ***Remove Mesh Intersection***  and ***Alternate Mesh Removal*** to True.
 
@@ -85,7 +96,7 @@ It could be also possible according to the Cura release to modify the parameters
 
 The menu function **Switch Middle mode** gives you the possibility to set/unset this mode without the necessity to go in the settings menu. 
 
-## Specific Mesh creation for the Middlemode
+## Specific Mesh creation for the Center Mode
 
 In the case of the creation of the text mesh that will be used for the identification of the part in the ***Middle Mode*** differs from the normal mode by a specific creation process: 
 - The mesh is created in the center of the part and is inverted by a mirror function so that the lettering appears in the right orientation under the part.

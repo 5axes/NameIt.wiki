@@ -56,6 +56,15 @@ Note : the generated meshes are identified by a specific attribute "Identificati
 
 ![model_parameter](https://github.com/5axes/NameIt/blob/main/images/model_parameter.png)
 
+## Rename models
+
+Fonction to rename several models in the same times.
+
+In case of several modifications  the first Item will start from (0)  -> can be usefull for the function **Add Number From Part** 
+
+![Rename several models](https://github.com/5axes/NameIt/blob/main/images/rename_list.png)
+
+
 ### Define Text Parameters
 
 The function **Define Text Parameters** gives you the possibility to change the text definition size and some additional parameter like ***Prefix*** and ***Suffix*** you can add to the **number identifiers**.

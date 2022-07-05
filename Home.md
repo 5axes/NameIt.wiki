@@ -101,7 +101,7 @@ If you want to use these modes, you must fix the ***Mesh Fixes*** -> ***Union Ov
 It could be also possible according to the Cura release to modify the parameters ***Remove Mesh Intersection***  and ***Alternate Mesh Removal*** to True.
 
 
-![Middle Mode Parameters](https://github.com/5axes/NameIt/blob/main/images/MiddleModeParameters.jpg)
+![Center Mode Parameters](https://github.com/5axes/NameIt/blob/main/images/CenterModeParameters.jpg)
 
 The menu function **Switch Middle mode** gives you the possibility to set/unset this mode without the necessity to go in the settings menu. 
 

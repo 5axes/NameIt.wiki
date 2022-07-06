@@ -84,8 +84,6 @@ You can also specify a specific ***Initial Layer Speed*** used to print these ma
 By using this option the text will be add not on the border of the part but mirrored in the center of the print. In this way only the line pattern of the first layer is modified, without adding to much print time.
 
 ![Center Mode](https://github.com/5axes/NameIt/blob/main/images/CenterMode.jpg)
- 
-![Middle Mode Parameters](https://github.com/5axes/NameIt/blob/main/images/CenterModeParameters.jpg)
 
 
 The Location type **Center (not filled)** generate a model without infil/Wall and Top/bottom layer. The result if these settings is normaly a text engraved in the bottom of the part.

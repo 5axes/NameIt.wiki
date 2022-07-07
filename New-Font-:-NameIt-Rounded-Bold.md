@@ -16,28 +16,28 @@ This Police true type font will be called [NameIt-Rounded](https://github.com/5a
 
 You can edit this project file [NameItRounded-Bold.sfd](https://github.com/5axes/NameIt/blob/main/models/NameIt%20Rounded/NameItRounded-Bold.sfd)  by using the excelent Free Software [fontforge](https://github.com/fontforge).
 
-## ABCDEFGHIJKLMNOPQRSTUVWXYZ
+### ABCDEFGHIJKLMNOPQRSTUVWXYZ
 ![ABCDEFGHIJKLMNOPQRSTUVWXYZ](https://github.com/5axes/NameIt/blob/main/images/ABCDEFGHIJKLMNOPQRSTUVWXYZ.png)
 
-## 0123456789
+### 0123456789
 ![0123456789](https://github.com/5axes/NameIt/blob/main/images/0123456789.png)
 
-## %&~@{([-_^)]=}’`
-![%&~@{([-_^)]=}](https://github.com/5axes/NameIt/blob/main/images/%&~@{([-_^)]=}’`.png)
+### %&~@{([-_^)]=}’`
+![%&~@{([-_^)]=}](https://github.com/5axes/NameIt/blob/main/images/%&.png)
 
-## ¥$£€
+### ¥$£€
 ![¥$£€](https://github.com/5axes/NameIt/blob/main/images/¥$£€.png)
 
-## ÆŒ
+### ÆŒ
 ![ÆŒ](https://github.com/5axes/NameIt/blob/main/images/ÆŒ.png)
 
-## ÀÁÂÃÄÅ
+### ÀÁÂÃÄÅ
 ![ÀÁÂÃÄÅ](https://github.com/5axes/NameIt/blob/main/images/ÀÁÂÃÄÅ.png)
 
-## ÈÉÊË
+### ÈÉÊË
 ![0123456789](https://github.com/5axes/NameIt/blob/main/images/ÈÉÊË.png)
 
-## ÌÍÎÏ
+### ÌÍÎÏ
 ![ÌÍÎÏ](https://github.com/5axes/NameIt/blob/main/images/ÌÍÎÏ.png)
 
 ## ÒÓÔÕÖØ
@@ -46,18 +46,34 @@ You can edit this project file [NameItRounded-Bold.sfd](https://github.com/5axes
 ## ÙÚÛÜ
 ![ÙÚÛÜ](https://github.com/5axes/NameIt/blob/main/images/ÙÚÛÜ.png)
 
-## ÝŸ
+### ÝŸ
 ![ÝŸ](https://github.com/5axes/NameIt/blob/main/images/ÝŸ.png)
 
-## ÇÐÑß
+### ÇÐÑß
 ![ÇÐÑß](https://github.com/5axes/NameIt/blob/main/images/ÇÐÑß.png)
 
-
-## +-±×÷
+### +-±×÷
 ![+-±×÷](https://github.com/5axes/NameIt/blob/main/images/+-±×÷.png)
 
-## ¹²³©®°¼½¾¿þπƒ‰™¡‘’»«
+### ¹²³©®°¼½¾¿þπƒ‰™¡‘’»«
 ![¹²³©®°¼½¾¿þπƒ‰™¡‘’](https://github.com/5axes/NameIt/blob/main/images/¹²³©®°¼½¾¿þπƒ‰™¡‘’»«.png)
 
-## * ‘’/\:?.<>|
+### * ‘’/\:?.<>|
 ![* ‘’/\:?.<>|](https://github.com/5axes/NameIt/blob/main/images/code_spe.png)
+
+## Optimal Font Size
+
+#### Nozzle 0.4
+
+- Size : 4 mm
+- Kerning : 0.2 mm
+
+#### Nozzle 0.6
+
+- Size : 
+- Kerning : 
+
+#### Nozzle 0.8
+
+- Size : 
+- Kerning : 

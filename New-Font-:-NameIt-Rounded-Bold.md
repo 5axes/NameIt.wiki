@@ -63,17 +63,22 @@ You can edit this project file [NameItRounded-Bold.sfd](https://github.com/5axes
 
 ## Optimal Font Size
 
+#### Nozzle 0.2
+
+- Size : 1-2 mm
+- Kerning : 0.2 mm
+
 #### Nozzle 0.4
 
-- Size : 4 mm
+- Size : 2-5 mm
 - Kerning : 0.2 mm
 
 #### Nozzle 0.6
 
-- Size : 
-- Kerning : 
+- Size : 4-6 mm
+- Kerning : 0.2 mm
 
 #### Nozzle 0.8
 
-- Size : 
-- Kerning : 
+- Size : 6-8 mm
+- Kerning : 0.2 mm

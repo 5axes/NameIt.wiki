@@ -5,7 +5,7 @@ Specification:
 - Easy printing is: 
 > * Printing a single outer contour,
 > * No interior infill
-> * Continuous motion that minimizes letter wraping when printing the first layer
+> * Continuous and rounded motion that minimizes letter wraping when printing the first layer
 
 
 ![Font NameIt Rounded Bold](https://github.com/5axes/NameIt/blob/main/images/fontNameIt.png)

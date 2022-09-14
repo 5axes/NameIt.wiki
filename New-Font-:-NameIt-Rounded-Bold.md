@@ -76,9 +76,9 @@ You can edit this project file [NameItRounded-Bold.sfd](https://github.com/5axes
 #### Nozzle 0.6
 
 - Size : 4-6 mm
-- Kerning : 0.2 mm
+- Kerning : 0.3 mm
 
 #### Nozzle 0.8
 
 - Size : 6-8 mm
-- Kerning : 0.2 mm
+- Kerning : 0.4 mm

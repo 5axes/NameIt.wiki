@@ -125,3 +125,8 @@ In the case of the creation of the text mesh that will be used for the identific
 ## Help
 
 This function will redirect you on the [Wiki](https://github.com/5axes/NameIt/wiki) of this repositery.
+
+
+# Youtube Video
+
+![Version 2.5.2](http://img.youtube.com/vi/L9t379SVrOA/0.jpg)](http://www.youtube.com/watch?v=L9t379SVrOA)

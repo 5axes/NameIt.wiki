@@ -129,4 +129,4 @@ This function will redirect you on the [Wiki](https://github.com/5axes/NameIt/wi
 
 # Youtube Video
 
-![Version 2.5.2](http://img.youtube.com/vi/L9t379SVrOA/0.jpg)](http://www.youtube.com/watch?v=L9t379SVrOA)
+[![Version 2.5.2](http://img.youtube.com/vi/L9t379SVrOA/0.jpg)](http://www.youtube.com/watch?v=L9t379SVrOA)

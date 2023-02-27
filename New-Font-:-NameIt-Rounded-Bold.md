@@ -8,58 +8,58 @@ Specification:
 > * Continuous and rounded motion that minimizes letter wraping when printing the first layer
 
 
-![Font NameIt Rounded Bold](https://github.com/5axes/NameIt/blob/main/images/fontNameIt.png)
+![Font NameIt Rounded Bold](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/fontNameIt.png)
 
 The creation of this Police is still in progress.
 
-This Police true type font will be called [NameIt-Rounded](https://github.com/5axes/NameIt/blob/main/models/NameIt%20Rounded/NameItRounded-Bold.ttf)  (with the same name of the plugin) 
+This Police true type font will be called [NameIt-Rounded](https://github.com/5axes/NameIt/blob/Without-Windows-Font/models/NameIt%20Rounded/NameItRounded-Bold.ttf)  (with the same name of the plugin) 
 
-You can edit this project file [NameItRounded-Bold.sfd](https://github.com/5axes/NameIt/blob/main/models/NameIt%20Rounded/NameItRounded-Bold.sfd)  by using the excelent Free Software [fontforge](https://github.com/fontforge).
+You can edit this project file [NameItRounded-Bold.sfd](https://github.com/5axes/NameIt/blob/Without-Windows-Font/models/NameIt%20Rounded/NameItRounded-Bold.sfd)  by using the excelent Free Software [fontforge](https://github.com/fontforge).
 
 ### ABCDEFGHIJKLMNOPQRSTUVWXYZ
-![ABCDEFGHIJKLMNOPQRSTUVWXYZ](https://github.com/5axes/NameIt/blob/main/images/ABCDEFGHIJKLMNOPQRSTUVWXYZ.png)
+![ABCDEFGHIJKLMNOPQRSTUVWXYZ](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/ABCDEFGHIJKLMNOPQRSTUVWXYZ.png)
 
 ### 0123456789
-![0123456789](https://github.com/5axes/NameIt/blob/main/images/0123456789.png)
+![0123456789](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/0123456789.png)
 
 ### %&~@{([-_^)]=}’`
-![%&~@{([-_^)]=}](https://github.com/5axes/NameIt/blob/main/images/@.png)
+![%&~@{([-_^)]=}](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/@.png)
 
 ### ¥$£€
-![¥$£€](https://github.com/5axes/NameIt/blob/main/images/¥$£€.png)
+![¥$£€](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/¥$£€.png)
 
 ### ÆŒ
-![ÆŒ](https://github.com/5axes/NameIt/blob/main/images/ÆŒ.png)
+![ÆŒ](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/ÆŒ.png)
 
 ### ÀÁÂÃÄÅ
-![ÀÁÂÃÄÅ](https://github.com/5axes/NameIt/blob/main/images/ÀÁÂÃÄÅ.png)
+![ÀÁÂÃÄÅ](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/ÀÁÂÃÄÅ.png)
 
 ### ÈÉÊË
-![0123456789](https://github.com/5axes/NameIt/blob/main/images/ÈÉÊË.png)
+![0123456789](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/ÈÉÊË.png)
 
 ### ÌÍÎÏ
-![ÌÍÎÏ](https://github.com/5axes/NameIt/blob/main/images/ÌÍÎÏ.png)
+![ÌÍÎÏ](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/ÌÍÎÏ.png)
 
 ## ÒÓÔÕÖØ
-![ÒÓÔÕÖØ](https://github.com/5axes/NameIt/blob/main/images/ÒÓÔÕÖØ.png)
+![ÒÓÔÕÖØ](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/ÒÓÔÕÖØ.png)
 
 ## ÙÚÛÜ
-![ÙÚÛÜ](https://github.com/5axes/NameIt/blob/main/images/ÙÚÛÜ.png)
+![ÙÚÛÜ](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/ÙÚÛÜ.png)
 
 ### ÝŸ
-![ÝŸ](https://github.com/5axes/NameIt/blob/main/images/ÝŸ.png)
+![ÝŸ](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/ÝŸ.png)
 
 ### ÇÐÑß
-![ÇÐÑß](https://github.com/5axes/NameIt/blob/main/images/ÇÐÑß.png)
+![ÇÐÑß](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/ÇÐÑß.png)
 
 ### +-±×÷
-![+-±×÷](https://github.com/5axes/NameIt/blob/main/images/+-±×÷.png)
+![+-±×÷](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/+-±×÷.png)
 
 ### ¹²³©®°¼½¾¿þπƒ‰™¡‘’»«
-![¹²³©®°¼½¾¿þπƒ‰™¡‘’](https://github.com/5axes/NameIt/blob/main/images/¹²³©®°¼½¾¿þπƒ‰™¡‘’»«.png)
+![¹²³©®°¼½¾¿þπƒ‰™¡‘’](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/¹²³©®°¼½¾¿þπƒ‰™¡‘’»«.png)
 
 ### * ‘’/\:?.<>|
-![* ‘’/\:?.<>|](https://github.com/5axes/NameIt/blob/main/images/code_spe.png)
+![* ‘’/\:?.<>|](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/code_spe.png)
 
 ## Optimal Font Size
 

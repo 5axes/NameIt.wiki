@@ -4,7 +4,7 @@
 ## Marketplace (recommended):
 This plugin is now avalaible in the Cura marketplace. So you can install it automaticaly from this place:
 
-![Automatic Install]((https://github.com/5axes/NameIt/blob/main/images/marketplace.jpg)
+![Automatic Install](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/marketplace.jpg)
 
 [Name It on Ultimaker Market place](https://marketplace.ultimaker.com/app/cura/plugins/5axes/NameIt)
 

@@ -122,6 +122,16 @@ In the case of the creation of the text mesh that will be used for the identific
 
 ![Middle Mode Settings](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/SettingsMiddleMode.jpg)
 
+## Plugin Parameters
+
+This menu give you access to the plugin parameters.
+
+![Middle Mode Settings](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/plugin-parameters.jpg)
+
+### Add Name It as context menu
+
+You can set add the Name It Functions as Context Menu. You Must restart Cura to apply this change.
+
 ## Help
 
 This function will redirect you on the [Wiki](https://github.com/5axes/NameIt/wiki) of this repositery.

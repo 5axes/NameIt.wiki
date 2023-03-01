@@ -112,9 +112,9 @@ The Location type **Center (not filled)** generate a model without infil/Wall an
 
 #### Special settings
 
-If you want to use these modes, you must fix the ***Mesh Fixes*** -> ***Union Overlaping Volumes*** to ***false***.
+If you want to use this mode, you must fix the ***Mesh Fixes*** Union Overlaping Volumes to ***false***.  (Parameter automaticaly fixed as Per Model Settings on the text by the Plugin)
 
-It could be also possible according to the Cura release to modify the parameters ***Remove Mesh Intersection***  and ***Alternate Mesh Removal*** to True.
+It could be also possible *according to the Cura release* to modify the parameters ***Remove Mesh Intersection***  and ***Alternate Mesh Removal*** to True.
 
 
 ![Center Mode Parameters](https://github.com/5axes/NameIt/blob/Without-Windows-Font/images/CenterModeParameters.jpg)

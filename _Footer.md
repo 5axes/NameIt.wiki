@@ -1,0 +1,1 @@
+NameIt Plugin [On Ultimaker Marketplace](https://marketplace.ultimaker.com/app/cura/plugins/5axes/NameIt)
